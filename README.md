@@ -2,7 +2,7 @@
 
 Visualizador 3D interativo para páginas de produto, feito com [`<model-viewer>`](https://modelviewer.dev/), publicado no GitHub Pages e embutido no WordPress por iframe.
 
-**Demo:** https://lucasmede1ros.github.io/3d/
+**Demo:** https://pichau3d.github.io/3d/
 
 ## Como funciona
 
@@ -23,7 +23,7 @@ Visualizador 3D interativo para páginas de produto, feito com [`<model-viewer>`
 <!-- Troque PARAMETRO pelo nome real do parâmetro lido no index.html -->
 ```html
 <iframe
-  src="https://lucasmede1ros.github.io/3d/?PARAMETRO=NOME-DO-MODELO"
+  src="https://pichau3d.github.io/3d/?PARAMETRO=NOME-DO-MODELO"
   width="100%"
   height="600"
   style="border:0"
